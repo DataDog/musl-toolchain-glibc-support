@@ -15,8 +15,8 @@ FROM ${IMAGE_MIRROR}/php:8.2-zts-alpine AS php82
 FROM ${IMAGE_MIRROR}/php:8.3-zts-alpine AS php83
 FROM ${IMAGE_MIRROR}/php:8.4-zts-alpine AS php84
 FROM ${IMAGE_MIRROR}/php:8.5-zts-alpine AS php85
-# PHP 8.6+ images have no zts variant: their cli variant is ZTS.
-FROM ${IMAGE_MIRROR}/php:8.6-rc-cli-alpine AS php86
+# PHP 8.6+ cli images are ZTS; the mirror has no 8.6-zts-alpine alias.
+FROM ${IMAGE_MIRROR}/php:8.6-cli-alpine AS php86
 
 FROM ${BUILD_ENV_IMAGE}
 
